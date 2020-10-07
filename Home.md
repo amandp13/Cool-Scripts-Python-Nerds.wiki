@@ -1,2 +1,2 @@
-## # Welcome to the Cool-Scripts-Python-Nerds wiki!
-### A curated collection of awesome Python scripts from basic to advance with automation task scripts. This is the project from which you can learn that how to contribute a open source contest and specially during in Open source contest as a Pythoneer.
+## Welcome to the Cool-Scripts-Python-Nerds wiki!
+### A curated collection of awesome Python scripts from basic to advance with automation task scripts. This is the project from which you can learn how to contribute an open-source contest and especially during in Open source contest as a Python.
